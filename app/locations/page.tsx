@@ -5,7 +5,7 @@ import Footer from "../_components/Footer";
 
 export const metadata: Metadata = {
   title: "Our Locations",
-  description: "Find your nearest Teapresso: Manchester, Leeds, Glasgow and Toronto, with new shops opening soon. Open daily, 11:00 to 22:00.",
+  description: "Find your nearest Teapresso: Manchester, Leeds, Glasgow and Toronto, with new shops opening soon. Open daily from 11:00.",
   alternates: { canonical: "/locations" },
 };
 
@@ -95,14 +95,14 @@ export default function LocationsPage() {
             <p style={{ flex: "1 1 280px", margin: "0", fontSize: "16px", lineHeight: "1.6", color: "#3a3a38" }}>
               100 Byres Rd
               <br />
-              Glasgow G12 8TA
+              Glasgow G12 8TB
             </p>
             <p style={{ flex: "0 0 200px", margin: "0", fontSize: "16px", lineHeight: "1.6", color: "#3a3a38" }}>
               Mon–Sun
               <br />
               11:00–22:00
             </p>
-            <a href="https://www.google.com/maps/search/?api=1&query=100+Byres+Rd+Glasgow+G12+8TA" style={{ flex: "0 0 auto", display: "inline-flex", alignItems: "center", minHeight: "44px", padding: "0 18px", border: "1px solid #111111", color: "#111111", textDecoration: "none", fontFamily: "var(--font-jost), sans-serif", fontWeight: "500", fontSize: "11px", letterSpacing: "0.18em", textTransform: "uppercase" }}>
+            <a href="https://www.google.com/maps/search/?api=1&query=100+Byres+Rd+Glasgow+G12+8TB" style={{ flex: "0 0 auto", display: "inline-flex", alignItems: "center", minHeight: "44px", padding: "0 18px", border: "1px solid #111111", color: "#111111", textDecoration: "none", fontFamily: "var(--font-jost), sans-serif", fontWeight: "500", fontSize: "11px", letterSpacing: "0.18em", textTransform: "uppercase" }}>
               Get directions
             </a>
           </div>
@@ -118,11 +118,7 @@ export default function LocationsPage() {
               <br />
               New drinks are developed and tested here first.
             </p>
-            <p style={{ flex: "0 0 200px", margin: "0", fontSize: "16px", lineHeight: "1.6", color: "#5c5c5a" }}>
-              Mon–Sun
-              <br />
-              11:00–22:00
-            </p>
+            <p style={{ flex: "0 0 200px", margin: "0", fontSize: "16px", lineHeight: "1.6", color: "#5c5c5a" }}>Hours to follow</p>
             <span style={{ flex: "0 0 auto", display: "inline-flex", alignItems: "center", minHeight: "44px", padding: "0 18px", border: "1px dashed #b5b5b0", color: "#5c5c5a", fontFamily: "var(--font-jost), sans-serif", fontWeight: "500", fontSize: "11px", letterSpacing: "0.18em", textTransform: "uppercase" }}>
               Opening soon
             </span>
@@ -194,9 +190,9 @@ export default function LocationsPage() {
               Thornhill, ON L3T 7T1
             </p>
             <p style={{ flex: "0 0 200px", margin: "0", fontSize: "16px", lineHeight: "1.6", color: "#3a3a38" }}>
-              Mon–Sun
+              Sun–Thu 11:00–23:00
               <br />
-              11:00–22:00
+              Fri–Sat 11:00–00:00
             </p>
             <a href="https://www.google.com/maps/search/?api=1&query=505+Highway+7+East+Unit+16+Thornhill+ON" style={{ flex: "0 0 auto", display: "inline-flex", alignItems: "center", minHeight: "44px", padding: "0 18px", border: "1px solid #111111", color: "#111111", textDecoration: "none", fontFamily: "var(--font-jost), sans-serif", fontWeight: "500", fontSize: "11px", letterSpacing: "0.18em", textTransform: "uppercase" }}>
               Get directions

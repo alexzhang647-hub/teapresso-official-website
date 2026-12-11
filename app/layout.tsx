@@ -82,7 +82,7 @@ const STRUCTURED_DATA = {
   address: [
     { "@type": "PostalAddress", streetAddress: "149–153 Oxford Rd", addressLocality: "Manchester", postalCode: "M1 7EE", addressCountry: "GB" },
     { "@type": "PostalAddress", streetAddress: "61 The Headrow", addressLocality: "Leeds", postalCode: "LS1 6LR", addressCountry: "GB" },
-    { "@type": "PostalAddress", streetAddress: "100 Byres Rd", addressLocality: "Glasgow", postalCode: "G12 8TA", addressCountry: "GB" },
+    { "@type": "PostalAddress", streetAddress: "100 Byres Rd", addressLocality: "Glasgow", postalCode: "G12 8TB", addressCountry: "GB" },
   ],
   openingHours: "Mo-Su 11:00-22:00",
 };

@@ -206,7 +206,7 @@ export default function HomePage() {
               Our locations
             </span>
             <h2 style={{ margin: "0", fontFamily: "var(--font-jost), sans-serif", fontWeight: "500", fontSize: "clamp(32px, 3.6vw, 52px)", lineHeight: "1.05", letterSpacing: "-0.01em", color: "#111111" }}>
-              Open daily, 11:00 to 22:00.
+              Open daily from 11:00.
             </h2>
             <Link href="/locations" style={{ alignSelf: "flex-start", display: "inline-flex", alignItems: "center", minHeight: "48px", fontFamily: "var(--font-jost), sans-serif", fontWeight: "500", letterSpacing: "0.18em", textTransform: "uppercase", fontSize: "12px", color: "#111111", textUnderlineOffset: "6px" }}>
               All locations
