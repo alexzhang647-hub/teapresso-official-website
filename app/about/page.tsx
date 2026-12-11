@@ -56,7 +56,7 @@ export default function AboutPage() {
               Teapresso opened its first shop in Manchester in 2024. Our house teas are ground, weighed and pulled through a pressure extraction machine, one cup at a time, the way a barista pulls a shot.
             </p>
             <p style={{ margin: "0", maxWidth: "34em", fontSize: "17px", lineHeight: "1.6", color: "#3a3a38" }}>
-              What comes out has the body of coffee and the clarity of the leaf. We build lattes, matcha and seasonal drinks around it, and serve them in shops that are calm, bright and unhurried.
+              What comes out has the body of coffee and the clarity of the leaf. We build our tea lattes and frappes on it, and serve them beside matcha, coffee and seasonal drinks in shops that are calm, bright and unhurried.
             </p>
             <span style={{ fontFamily: "var(--font-jost), sans-serif", fontWeight: "500", fontSize: "11px", letterSpacing: "0.18em", textTransform: "uppercase", color: "#5c5c5a", borderTop: "1px solid #dcdcd8", paddingTop: "18px" }}>
               UK · Canada · USA

@@ -32,7 +32,7 @@ export default function HomePage() {
               by the cup.
             </h2>
             <p style={{ margin: "0", maxWidth: "30em", fontSize: "16px", lineHeight: "1.65", color: "#3a3a38" }}>
-              Teapresso is a modern tea and coffee house. Our milk teas start as whole leaves, ground, weighed and extracted for each cup. Alongside them: a full matcha series and specialty coffee.
+              Teapresso is a modern beverage shop. Our milk teas start as whole leaves, ground, weighed and extracted for each cup. Alongside them: a full matcha series and specialty coffee.
             </p>
           </div>
           <figure style={{ flex: "0 1 400px", minWidth: "0", margin: "0", display: "flex", flexDirection: "column", gap: "12px" }}>

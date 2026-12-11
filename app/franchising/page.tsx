@@ -119,7 +119,7 @@ export default function FranchisingPage() {
                 Type of operation
               </span>
               <p style={{ margin: "0", fontSize: "16px", lineHeight: "1.6", color: "#3a3a38" }}>
-                Tea-led beverage shop: freshly extracted milk tea and specialty coffee for dine-in, takeaway and delivery, in compact units.
+                Modern beverage shop: freshly extracted milk tea and specialty coffee for dine-in, takeaway and delivery, in compact units.
               </p>
             </div>
             <div style={{ borderTop: "1px solid #111111", padding: "20px 0 32px", display: "flex", flexDirection: "column", gap: "10px" }}>
