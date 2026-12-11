@@ -9,7 +9,10 @@ const LABEL = {
   color: "#5c5c5a",
 } as const;
 
-const LINK = { color: "#111111", textDecoration: "none", fontSize: "15px", lineHeight: "1.9" } as const;
+// Links are 44px tall so they are easy to tap on a phone.
+const TAP = { display: "inline-flex", alignItems: "center", minHeight: "44px" } as const;
+
+const LINK = { ...TAP, alignSelf: "flex-start", color: "#111111", textDecoration: "none", fontSize: "15px", lineHeight: "1.3" } as const;
 
 const COLUMNS = [
   {
@@ -60,7 +63,7 @@ export default function Footer({ legal = "© 2026 Teapresso" }: Props) {
             }}
           >
             {COLUMNS.map((column) => (
-              <div key={column.title} style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
+              <div key={column.title} style={{ display: "flex", flexDirection: "column" }}>
                 <span style={{ ...LABEL, marginBottom: "6px" }}>{column.title}</span>
                 {column.links.map((link) => (
                   <Link key={link.href} href={link.href} style={LINK}>
@@ -69,7 +72,7 @@ export default function Footer({ legal = "© 2026 Teapresso" }: Props) {
                 ))}
               </div>
             ))}
-            <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
+            <div style={{ display: "flex", flexDirection: "column" }}>
               <span style={{ ...LABEL, marginBottom: "6px" }}>Follow</span>
               <a href="https://www.instagram.com/teapresso.uk/" target="_blank" rel="noopener noreferrer" style={LINK}>
                 Instagram
@@ -83,13 +86,14 @@ export default function Footer({ legal = "© 2026 Teapresso" }: Props) {
             display: "flex",
             flexWrap: "wrap",
             justifyContent: "space-between",
-            gap: "12px",
+            alignItems: "center",
+            gap: "0 12px",
             borderTop: "1px solid #dcdcd8",
-            paddingTop: "22px",
+            paddingTop: "8px",
           }}
         >
           <span>{legal}</span>
-          <Link href="/privacy" style={{ color: "#5c5c5a", textDecoration: "none" }}>
+          <Link href="/privacy" style={{ ...TAP, color: "#5c5c5a", textDecoration: "none" }}>
             Privacy Policy
           </Link>
         </div>

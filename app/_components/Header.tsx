@@ -39,7 +39,8 @@ export default function Header({ current, tint = false }: Props) {
           boxSizing: "border-box",
         }}
       >
-        <Link href="/" aria-label="Teapresso home" style={{ display: "block", lineHeight: "0" }}>
+        {/* The padding makes the logo a 44px tap target; the negative margin keeps the header the same height. */}
+        <Link href="/" aria-label="Teapresso home" style={{ display: "block", lineHeight: "0", padding: "11px 0", margin: "-11px 0" }}>
           <img src="/brand/wordmark.svg" alt="Teapresso" style={{ height: "22px", width: "auto" }} />
         </Link>
         <nav
