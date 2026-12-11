@@ -3,6 +3,8 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { PointerEvent } from "react";
 import Link from "next/link";
+import { localePath, translator, type Lang } from "../_i18n/config";
+import { HERO } from "../_i18n/tables/hero";
 
 // One drink stands for each series. The ring has twice as many places as there are series,
 // so every series stands on it twice, opposite itself, and the disc always looks full.
@@ -36,7 +38,8 @@ const BUTTON = {
 } as const;
 
 /** The rotating menu on the Home page. Styles live in globals.css under ".tp-". */
-export default function Turntable() {
+export default function Turntable({ lang = "en" }: { lang?: Lang }) {
+  const t = translator(lang, HERO);
   // step counts turns of one place on the ring; it is never wrapped, so the disc always takes the short way round.
   const [step, setStep] = useState(0);
   const hover = useRef(false);
@@ -81,7 +84,7 @@ export default function Turntable() {
   return (
     <section
       className="tp-hero"
-      aria-label="Drink series"
+      aria-label={t("Drink series")}
       onMouseEnter={() => {
         hover.current = true;
       }}
@@ -92,7 +95,7 @@ export default function Turntable() {
       <div className="tp-heroin">
         <div className="tp-toprow">
           <h1 className="tp-label">Teapresso — Modern Beverage Shop</h1>
-          <p className="tp-label tp-hint">Tap a cup or swipe to turn</p>
+          <p className="tp-label tp-hint">{t("Tap a cup or swipe to turn")}</p>
         </div>
         <div className="tp-copy">
           {/* The text on the left: one block per series, only the one in front is shown. */}
@@ -107,32 +110,32 @@ export default function Turntable() {
                   style={{ opacity: on ? 1 : 0, visibility: on ? "visible" : "hidden", transform: `translateY(${on ? 0 : 10}px)` }}
                 >
                   <p className="tp-label">
-                    {pad(i + 1)} / {pad(N)} — Series
+                    {pad(i + 1)} / {pad(N)}{" — " + t("Series")}
                   </p>
                   <h2 className="tp-title">{d.series}</h2>
-                  <p className="tp-desc">{d.desc}</p>
+                  <p className="tp-desc">{t(d.desc)}</p>
                   <p className="tp-label" style={{ marginTop: "4px", display: d.shown ? "block" : "none" }}>
-                    Shown — {d.shown}
+                    {t("Shown") + " — "}{d.shown}
                   </p>
                 </div>
               );
             })}
           </div>
           <div className="tp-cta">
-            <Link href="/click-collect" style={{ ...BUTTON, padding: "0 22px", background: "#111111", color: "#ffffff", textDecoration: "none" }}>
-              Order now
+            <Link href={localePath(lang, "/click-collect")} style={{ ...BUTTON, padding: "0 22px", background: "#111111", color: "#ffffff", textDecoration: "none" }}>
+              {t("Order now")}
             </Link>
-            <Link href="/menu" style={{ ...BUTTON, color: "#111111", textUnderlineOffset: "6px" }}>
-              View our menu
+            <Link href={localePath(lang, "/menu")} style={{ ...BUTTON, color: "#111111", textUnderlineOffset: "6px" }}>
+              {t("View our menu")}
             </Link>
           </div>
           <div className="tp-nav">
-            <button type="button" className="tp-arrow" aria-label="Previous series" onClick={() => go(-1)}>
+            <button type="button" className="tp-arrow" aria-label={t("Previous series")} onClick={() => go(-1)}>
               <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
                 <path d="M10 3 L5 8 L10 13" fill="none" stroke="currentColor" style={{ strokeWidth: 1.5 }} />
               </svg>
             </button>
-            <button type="button" className="tp-arrow" aria-label="Next series" onClick={() => go(1)}>
+            <button type="button" className="tp-arrow" aria-label={t("Next series")} onClick={() => go(1)}>
               <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
                 <path d="M6 3 L11 8 L6 13" fill="none" stroke="currentColor" style={{ strokeWidth: 1.5 }} />
               </svg>
@@ -184,7 +187,7 @@ export default function Turntable() {
               <button
                 type="button"
                 className="tp-hit"
-                aria-label={on ? `${d.series} series, in front now` : `Turn to the ${d.series} series`}
+                aria-label={(on ? t("{series} series, in front now") : t("Turn to the {series} series")).replace("{series}", d.series)}
                 style={{ visibility: dist <= 3 ? "visible" : "hidden" }}
                 onClick={() => {
                   if (Date.now() - swiped.current < 400) return;

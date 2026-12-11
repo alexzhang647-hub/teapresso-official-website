@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { localePath, translator, type Lang } from "../_i18n/config";
+import { COMMON } from "../_i18n/tables/common";
 
 const LABEL = {
   fontFamily: "var(--font-jost), sans-serif",
@@ -36,9 +38,12 @@ const COLUMNS = [
 type Props = {
   /** The line at the bottom left. The Franchising page names the franchising company here. */
   legal?: string;
+  /** The language of the page. English when left out. */
+  lang?: Lang;
 };
 
-export default function Footer({ legal = "© 2026 Teapresso" }: Props) {
+export default function Footer({ legal = "© 2026 Teapresso", lang = "en" }: Props) {
+  const t = translator(lang, COMMON);
   return (
     <footer
       style={{
@@ -64,16 +69,16 @@ export default function Footer({ legal = "© 2026 Teapresso" }: Props) {
           >
             {COLUMNS.map((column) => (
               <div key={column.title} style={{ display: "flex", flexDirection: "column" }}>
-                <span style={{ ...LABEL, marginBottom: "6px" }}>{column.title}</span>
+                <span style={{ ...LABEL, marginBottom: "6px" }}>{t(column.title)}</span>
                 {column.links.map((link) => (
-                  <Link key={link.href} href={link.href} style={LINK}>
-                    {link.label}
+                  <Link key={link.href} href={localePath(lang, link.href)} style={LINK}>
+                    {t(link.label)}
                   </Link>
                 ))}
               </div>
             ))}
             <div style={{ display: "flex", flexDirection: "column" }}>
-              <span style={{ ...LABEL, marginBottom: "6px" }}>Follow</span>
+              <span style={{ ...LABEL, marginBottom: "6px" }}>{t("Follow")}</span>
               <a href="https://www.instagram.com/teapresso.uk/" target="_blank" rel="noopener noreferrer" style={LINK}>
                 Instagram
               </a>
@@ -93,8 +98,9 @@ export default function Footer({ legal = "© 2026 Teapresso" }: Props) {
           }}
         >
           <span>{legal}</span>
+          {/* The Privacy Policy is in English only; in other languages the link says so. */}
           <Link href="/privacy" style={{ ...TAP, color: "#5c5c5a", textDecoration: "none" }}>
-            Privacy Policy
+            {t("Privacy Policy")}
           </Link>
         </div>
       </div>

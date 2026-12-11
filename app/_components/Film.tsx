@@ -1,9 +1,12 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { translator, type Lang } from "../_i18n/config";
+import { HERO } from "../_i18n/tables/hero";
 
 /** The film on the Home page. It starts silently by itself; the player's own controls turn the sound on. */
-export default function Film() {
+export default function Film({ lang = "en" }: { lang?: Lang }) {
+  const t = translator(lang, HERO);
   const ref = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
@@ -24,7 +27,7 @@ export default function Film() {
       loop
       playsInline
       preload="metadata"
-      aria-label="Teapresso film: a tea frappe made at the bar, from grinding the leaves to the finished cup"
+      aria-label={t("Teapresso film: a tea frappe made at the bar, from grinding the leaves to the finished cup")}
       style={{ display: "block", width: "100%", height: "auto", aspectRatio: "9 / 16", objectFit: "cover", background: "#111111" }}
     />
   );

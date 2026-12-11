@@ -22,6 +22,9 @@ const OPTIONAL_FIELDS: [key: string, label: string][] = [
   ["funds", "Funds available"],
 ];
 
+// The language of the page the form was sent from, so the team knows which language to reply in.
+const PAGE_LANGUAGES: Record<string, string> = { "zh-hant": "Traditional Chinese", es: "Spanish", fr: "French", ja: "Japanese" };
+
 const MAX_LENGTH = { short: 200, message: 5000 };
 
 function text(value: unknown, max: number): string {
@@ -51,7 +54,8 @@ export async function POST(req: NextRequest) {
     const value = text(body[key], MAX_LENGTH.short);
     if (value) lines.push(`${label}: ${value}`);
   }
-  lines.push(`Sent from: ${body.form === "franchise" ? "Franchising page" : "Contact page"}`, "", "Message:", message);
+  const pageLanguage = PAGE_LANGUAGES[text(body.lang, MAX_LENGTH.short)];
+  lines.push(`Sent from: ${body.form === "franchise" ? "Franchising page" : "Contact page"}${pageLanguage ? `, in ${pageLanguage}` : ""}`, "", "Message:", message);
 
   try {
     const resend = new Resend(process.env.RESEND_API_KEY);

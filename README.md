@@ -12,18 +12,37 @@ npm run dev
 
 ## Pages
 
-| Route | File |
-| --- | --- |
-| `/` | `app/page.tsx` |
-| `/menu` | `app/menu/page.tsx` |
-| `/locations` | `app/locations/page.tsx` |
-| `/about` | `app/about/page.tsx` |
-| `/contact` | `app/contact/page.tsx` |
-| `/click-collect` | `app/click-collect/` |
-| `/franchising` | `app/franchising/page.tsx` |
-| `/privacy` | `app/privacy/page.tsx` |
+Each page is written once, in `app/_views`, and shown in five languages.
 
-Shared parts are in `app/_components`: the header and footer, the rotating menu on Home (`Turntable`), the film, and the two forms.
+| Page | English | Other languages | Written in |
+| --- | --- | --- | --- |
+| Home | `/` | `/fr`, `/es`, `/ja`, `/zh-hant` | `app/_views/HomeView.tsx` |
+| Menu | `/menu` | `/fr/menu` … | `app/_views/MenuView.tsx` |
+| Our Locations | `/locations` | `/fr/locations` … | `app/_views/LocationsView.tsx` |
+| About Us | `/about` | `/fr/about` … | `app/_views/AboutView.tsx` |
+| Contact Us | `/contact` | `/fr/contact` … | `app/_views/ContactView.tsx` |
+| Click & Collect | `/click-collect` | `/fr/click-collect` … | `app/_views/ClickCollectView.tsx` |
+| Franchising | `/franchising` | `/fr/franchising` … | `app/_views/FranchisingView.tsx` |
+| Privacy Policy | `/privacy` | English only | `app/privacy/page.tsx` |
+
+The files under `app/menu`, `app/about` and so on are the English addresses; the files under `app/[lang]` are the same pages in the other languages. Both only say which view to show.
+
+Shared parts are in `app/_components`: the header and footer, the language menu, the rotating menu on Home (`Turntable`), the film, and the two forms.
+
+## Languages
+
+English, Traditional Chinese (`zh-hant`), Spanish (`es`), French (`fr`) and Japanese (`ja`). English is the original; the rest are translations of it.
+
+- **Where the translations are**: `app/_i18n/tables`, one file per page. Each row is the English text, then that text in Traditional Chinese, Spanish, French and Japanese, in that order.
+- **To change a translation**: edit its row.
+- **To change the English**: change it in the view, then change the row's English to match. A row is found by its English text, so text with no matching row is shown in English.
+- **To add text**: write it in the view inside `t("…")` and add a row for it.
+- **Not translated**: drink and series names, shop names, addresses and "Modern Beverage Shop". On the Traditional Chinese menu each drink also shows the Chinese name the shops use; those are in `ZH_NAMES` in `app/_i18n/tables/menu.ts`.
+- **Matcha is never described as extracted**, in any language. Only tea lattes and frappes are.
+- **Emails from the forms stay in English**, whatever the language of the page. The email says which language the page was in.
+- **To add a language**: add it to `LOCALES` and `LANGUAGES` in `app/_i18n/config.ts`, then add a column to every row of every table.
+
+Chinese and Japanese are set in the visitor's own system font, chosen by the `lang` attribute on the page wrapper in `app/[lang]/layout.tsx`. Jost has no Chinese or Japanese characters.
 
 ## Styling
 
@@ -37,7 +56,7 @@ Pages are styled inline, element by element. `app/globals.css` holds only the pa
 
 ## Changing the menu
 
-Edit the `SERIES` list at the top of `app/menu/page.tsx`. To add a drink, add its line and put its picture in `public/images/drinks`.
+Edit the `SERIES` list at the top of `app/_views/MenuView.tsx`. To add a drink, add its line and put its picture in `public/images/drinks`. If it is made of something not yet on the menu, add a row for that ingredient in `app/_i18n/tables/menu.ts`; until then the ingredient shows in English.
 
 ## Enquiry forms
 

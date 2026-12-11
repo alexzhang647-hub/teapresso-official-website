@@ -420,3 +420,16 @@ button:disabled {
     animation-play-state: paused;
   }
 }
+
+/* Translated pages (app/[lang]). Latin letters and numbers stay in Jost. Chinese and Japanese characters
+   are not in Jost, so they fall through to the system's own sans-serif, which the lang attribute on this
+   wrapper picks for the right language. */
+.tp-locale:lang(ja) {
+  line-break: strict;
+}
+
+/* The wide tracking of the small labels is for capital letters; characters sit closer. */
+.tp-locale:lang(ja) .tp-label,
+.tp-locale:lang(zh-Hant) .tp-label {
+  letter-spacing: 0.1em;
+}

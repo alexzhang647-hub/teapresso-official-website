@@ -1,12 +1,8 @@
-import type { Metadata } from "next";
-import ClickCollectView from "./ClickCollectView";
+import ClickCollectView from "../_views/ClickCollectView";
+import { pageMetadata } from "../_i18n/meta";
 
-export const metadata: Metadata = {
-  title: "Click & Collect",
-  description: "Order ahead and collect at the counter. Choose your Teapresso shop to start ordering.",
-  alternates: { canonical: "/click-collect" },
-};
+export const metadata = pageMetadata("/click-collect");
 
 export default function ClickCollectPage() {
-  return <ClickCollectView />;
+  return <ClickCollectView lang="en" />;
 }
