@@ -153,6 +153,7 @@ export const ZH_NAMES: Record<string, string> = {
   "Jasmine Snow Tea Latte": "冷飛白［茉莉雪芽］",
   "Orchid Tea Latte": "幽蘭月［白芽奇蘭］",
   "Rose Tea Latte": "墨染玫［玫瑰普洱］",
+  "Earl Grey Tea Latte": "落金烏",
   "Peach Tea Latte": "桃花仙［白桃烏龍］",
   "Osmanthus Tea Latte": "不待月［桂花烏龍］",
   "Oolong Tea Latte": "冬令時［大紅袍］",
