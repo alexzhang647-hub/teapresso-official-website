@@ -243,7 +243,11 @@ export default function LocationsView({ lang }: { lang: Lang }) {
                 {t("Florida")}
               </span>
             </div>
-            <p style={{ flex: "1 1 280px", margin: "0", fontSize: "16px", lineHeight: "1.6", color: "#5c5c5a" }}>{t("Address to follow")}</p>
+            <p style={{ flex: "1 1 280px", margin: "0", fontSize: "16px", lineHeight: "1.6", color: "#5c5c5a" }}>
+              {t("4214 E Plaza Dr")}
+              <br />
+              {t("Orlando, FL 32816")}
+            </p>
             <p style={{ flex: "0 0 200px", margin: "0", fontSize: "16px", lineHeight: "1.6", color: "#5c5c5a" }}>{t("Hours to follow")}</p>
             <span style={{ flex: "0 0 auto", display: "inline-flex", alignItems: "center", minHeight: "44px", padding: "0 18px", border: "1px dashed #b5b5b0", color: "#5c5c5a", fontFamily: "var(--font-jost), sans-serif", fontWeight: "500", fontSize: "11px", letterSpacing: "0.18em", textTransform: "uppercase" }}>
               {t("Opening soon")}
