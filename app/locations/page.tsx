@@ -26,11 +26,11 @@ export default function LocationsPage() {
           </div>
           <div style={{ display: "flex", gap: "32px", fontFamily: "var(--font-jost), sans-serif", fontWeight: "500", fontSize: "11px", letterSpacing: "0.18em", textTransform: "uppercase" }}>
             <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
-              <span style={{ fontFamily: "var(--font-jost), sans-serif", fontSize: "40px", letterSpacing: "0", color: "#111111" }}>04</span>
+              <span style={{ fontFamily: "var(--font-jost), sans-serif", fontSize: "40px", letterSpacing: "0", color: "#111111" }}>05</span>
               <span style={{ color: "#5c5c5a" }}>Open</span>
             </div>
             <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
-              <span style={{ fontFamily: "var(--font-jost), sans-serif", fontSize: "40px", letterSpacing: "0", color: "#111111" }}>07</span>
+              <span style={{ fontFamily: "var(--font-jost), sans-serif", fontSize: "40px", letterSpacing: "0", color: "#111111" }}>06</span>
               <span style={{ color: "#5c5c5a" }}>Opening soon</span>
             </div>
           </div>
@@ -41,7 +41,7 @@ export default function LocationsPage() {
         <div style={{ maxWidth: "1320px", margin: "0 auto", display: "flex", flexDirection: "column" }}>
           <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: "8px 24px", padding: "16px 0", borderTop: "1px solid #111111", fontFamily: "var(--font-jost), sans-serif", fontWeight: "500", fontSize: "11px", letterSpacing: "0.18em", textTransform: "uppercase" }}>
             <span style={{ color: "#111111" }}>01 — United Kingdom</span>
-            <span style={{ color: "#5c5c5a" }}>3 open · 4 opening soon</span>
+            <span style={{ color: "#5c5c5a" }}>4 open · 3 opening soon</span>
           </div>
           <div style={{ display: "flex", flexWrap: "wrap", alignItems: "baseline", gap: "8px 32px", borderTop: "1px solid #dcdcd8", padding: "28px 0" }}>
             <div style={{ flex: "1 1 300px", display: "flex", flexDirection: "column", gap: "4px" }}>
@@ -108,6 +108,27 @@ export default function LocationsPage() {
           </div>
           <div style={{ display: "flex", flexWrap: "wrap", alignItems: "baseline", gap: "8px 32px", borderTop: "1px solid #dcdcd8", padding: "28px 0" }}>
             <div style={{ flex: "1 1 300px", display: "flex", flexDirection: "column", gap: "4px" }}>
+              <h2 style={{ margin: "0", fontFamily: "var(--font-jost), sans-serif", fontWeight: "500", fontSize: "34px" }}>Leeds</h2>
+              <span style={{ fontFamily: "var(--font-jost), sans-serif", fontWeight: "500", fontSize: "11px", letterSpacing: "0.18em", textTransform: "uppercase", color: "#5c5c5a" }}>
+                Teapresso Matcha Bar
+              </span>
+            </div>
+            <p style={{ flex: "1 1 280px", margin: "0", fontSize: "16px", lineHeight: "1.6", color: "#3a3a38" }}>
+              Victoria Gate, Leeds
+              <br />
+              A counter for the matcha series. Every Teapresso shop serves the series too.
+            </p>
+            <p style={{ flex: "0 0 200px", margin: "0", fontSize: "16px", lineHeight: "1.6", color: "#3a3a38" }}>
+              Mon–Sat 10:00–18:00
+              <br />
+              Sun 11:00–17:00
+            </p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Victoria+Gate+Leeds" style={{ flex: "0 0 auto", display: "inline-flex", alignItems: "center", minHeight: "44px", padding: "0 18px", border: "1px solid #111111", color: "#111111", textDecoration: "none", fontFamily: "var(--font-jost), sans-serif", fontWeight: "500", fontSize: "11px", letterSpacing: "0.18em", textTransform: "uppercase" }}>
+              Get directions
+            </a>
+          </div>
+          <div style={{ display: "flex", flexWrap: "wrap", alignItems: "baseline", gap: "8px 32px", borderTop: "1px solid #dcdcd8", padding: "28px 0" }}>
+            <div style={{ flex: "1 1 300px", display: "flex", flexDirection: "column", gap: "4px" }}>
               <h2 style={{ margin: "0", fontFamily: "var(--font-jost), sans-serif", fontWeight: "500", fontSize: "34px", color: "#5c5c5a" }}>Manchester</h2>
               <span style={{ fontFamily: "var(--font-jost), sans-serif", fontWeight: "500", fontSize: "11px", letterSpacing: "0.18em", textTransform: "uppercase", color: "#5c5c5a" }}>
                 Teapresso Lab
@@ -117,23 +138,6 @@ export default function LocationsPage() {
               City Tower, Manchester
               <br />
               New drinks are developed and tested here first.
-            </p>
-            <p style={{ flex: "0 0 200px", margin: "0", fontSize: "16px", lineHeight: "1.6", color: "#5c5c5a" }}>Hours to follow</p>
-            <span style={{ flex: "0 0 auto", display: "inline-flex", alignItems: "center", minHeight: "44px", padding: "0 18px", border: "1px dashed #b5b5b0", color: "#5c5c5a", fontFamily: "var(--font-jost), sans-serif", fontWeight: "500", fontSize: "11px", letterSpacing: "0.18em", textTransform: "uppercase" }}>
-              Opening soon
-            </span>
-          </div>
-          <div style={{ display: "flex", flexWrap: "wrap", alignItems: "baseline", gap: "8px 32px", borderTop: "1px solid #dcdcd8", padding: "28px 0" }}>
-            <div style={{ flex: "1 1 300px", display: "flex", flexDirection: "column", gap: "4px" }}>
-              <h2 style={{ margin: "0", fontFamily: "var(--font-jost), sans-serif", fontWeight: "500", fontSize: "34px", color: "#5c5c5a" }}>Leeds</h2>
-              <span style={{ fontFamily: "var(--font-jost), sans-serif", fontWeight: "500", fontSize: "11px", letterSpacing: "0.18em", textTransform: "uppercase", color: "#5c5c5a" }}>
-                Teapresso Matcha Bar
-              </span>
-            </div>
-            <p style={{ flex: "1 1 280px", margin: "0", fontSize: "16px", lineHeight: "1.6", color: "#5c5c5a" }}>
-              Victoria Gate, Leeds
-              <br />
-              A counter for the matcha series. Every Teapresso shop serves the series too.
             </p>
             <p style={{ flex: "0 0 200px", margin: "0", fontSize: "16px", lineHeight: "1.6", color: "#5c5c5a" }}>Hours to follow</p>
             <span style={{ flex: "0 0 auto", display: "inline-flex", alignItems: "center", minHeight: "44px", padding: "0 18px", border: "1px dashed #b5b5b0", color: "#5c5c5a", fontFamily: "var(--font-jost), sans-serif", fontWeight: "500", fontSize: "11px", letterSpacing: "0.18em", textTransform: "uppercase" }}>
