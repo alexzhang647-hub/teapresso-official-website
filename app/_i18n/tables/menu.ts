@@ -161,7 +161,7 @@ export const ZH_NAMES: Record<string, string> = {
   // Tea Frappe
   "Jasmine Snow Tea Frappe": "陽春白雪",
   "Rose Lychee Tea Frappe": "瑰姿豔荔",
-  "Strawberry Peach Tea Frappe": "少女心事",
+  "Strawberry Peach Tea Frappe": "扶桃問夏",
   "Caramel Oolong Tea Frappe": "五陵年少",
 
   // Matcha
