@@ -77,7 +77,7 @@ export const MENU: Table = {
   "White peach oolong tea": ["白桃烏龍茶", "Té oolong de durazno blanco", "Thé oolong à la pêche blanche", "白桃烏龍茶"],
   "Osmanthus oolong": ["桂花烏龍", "Oolong de osmanto", "Oolong à l'osmanthe", "桂花烏龍茶"],
   "Rock oolong tea": ["岩茶烏龍", "Té oolong de roca", "Thé oolong de roche", "岩茶（烏龍茶）"],
-  "Glutinous rice green tea": ["糯香綠茶", "Té verde con aroma de arroz glutinoso", "Thé vert au parfum de riz gluant", "もち米香緑茶"],
+  "Glutinous rice green tea": ["糯香玄米茶", "Té verde con aroma de arroz glutinoso", "Thé vert au parfum de riz gluant", "もち米香緑茶"],
   "Peach tea": ["白桃茶", "Té de durazno", "Thé à la pêche", "ピーチティー"],
   "Oolong tea": ["烏龍茶", "Té oolong", "Thé oolong", "烏龍茶"],
   "Uji matcha": ["宇治抹茶", "Matcha de Uji", "Matcha d'Uji", "宇治抹茶"],
@@ -137,7 +137,7 @@ export const MENU: Table = {
 
 /**
  * The Chinese names the shops use, shown beside the English name on the Traditional Chinese menu.
- * They come from the shops' own ordering pages. A drink with no row shows its English name alone.
+ * They come from the shops' own ordering pages and Square catalogue. A drink with no row shows its English name alone.
  */
 export const ZH_NAMES: Record<string, string> = {
   // Series
@@ -156,7 +156,7 @@ export const ZH_NAMES: Record<string, string> = {
   "Peach Tea Latte": "桃花仙［白桃烏龍］",
   "Osmanthus Tea Latte": "不待月［桂花烏龍］",
   "Oolong Tea Latte": "冬令時［大紅袍］",
-  "Glutinous Rice Tea Latte": "觀自在",
+  "Glutinous Rice Tea Latte": "觀自在［糯香玄米茶］",
 
   // Tea Frappe
   "Jasmine Snow Tea Frappe": "陽春白雪",
@@ -177,11 +177,14 @@ export const ZH_NAMES: Record<string, string> = {
   "Roasted Brown Sugar Milk Boba": "烤黑糖珍珠牛乳",
   "Rose Brown Sugar Boba Milk Tea": "玫瑰黑糖珍珠奶茶",
   "Tiramisu Brown Sugar Milk Boba": "提拉米蘇珍珠鮮乳",
+  "Ube Brown Sugar Milk Boba": "Ube 黑糖珍珠拿鐵",
+  "Pistachio Brown Sugar Milk Boba": "開心果黑糖珍珠鮮乳",
 
   // Yoghurt Smoothie
   "Avocado Yoghurt Smoothie": "經典牛油果酸奶奶昔",
   "Earth Yoghurt Smoothie": "地球酸奶奶昔",
   "Berry Blast Yoghurt Smoothie": "草莓藍莓酸奶奶昔",
+  "Purple Rice Yoghurt Smoothie": "紫米酸奶奶昔",
 
   // Iced Lemon Tea
   "Iced Oolong Lemon Tea": "大紅袍檸檬茶",
