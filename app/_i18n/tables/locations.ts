@@ -15,12 +15,14 @@ export const LOCATIONS: Table = {
   "01 — United Kingdom": ["01 — 英國", "01 — Reino Unido", "01 — Royaume-Uni", "01 — イギリス"],
   "02 — Canada": ["02 — 加拿大", "02 — Canadá", "02 — Canada", "02 — カナダ"],
   "03 — USA": ["03 — 美國", "03 — EE. UU.", "03 — États-Unis", "03 — アメリカ"],
-  "3 open · 4 opening soon": ["3 家營業中 · 4 家即將開業", "3 abiertas · 4 próximamente", "3 ouvertes · 4 à venir", "営業中 3 · 近日オープン 4"],
+  "4 open · 3 opening soon": ["4 家營業中 · 3 家即將開業", "4 abiertas · 3 próximamente", "4 ouvertes · 3 à venir", "営業中 4 · 近日オープン 3"],
   "1 open · 1 opening soon": ["1 家營業中 · 1 家即將開業", "1 abierta · 1 próximamente", "1 ouverte · 1 à venir", "営業中 1 · 近日オープン 1"],
   "2 opening soon": ["2 家即將開業", "2 próximamente", "2 à venir", "近日オープン 2"],
 
   // Hours
   "Mon–Sun": ["週一至週日", "Lun–Dom", "Lun–Dim", "月〜日"],
+  "Mon–Sat 10:00–18:00": ["週一至週六 10:00–18:00", "Lun–Sáb 10:00–18:00", "Lun–Sam 10:00–18:00", "月〜土 10:00–18:00"],
+  "Sun 11:00–17:00": ["週日 11:00–17:00", "Dom 11:00–17:00", "Dim 11:00–17:00", "日 11:00–17:00"],
   "Sun–Thu 11:00–23:00": ["週日至週四 11:00–23:00", "Dom–Jue 11:00–23:00", "Dim–Jeu 11:00–23:00", "日〜木 11:00–23:00"],
   "Fri–Sat 11:00–00:00": ["週五、週六 11:00–24:00", "Vie–Sáb 11:00–00:00", "Ven–Sam 11:00–00:00", "金・土 11:00–24:00"],
   "Hours to follow": ["營業時間待公布", "Horario por confirmar", "Horaires à venir", "営業時間は後日お知らせ"],

@@ -362,7 +362,7 @@ export default function AboutView({ lang }: { lang: Lang }) {
                 {t("Matcha, out in the open. A line given to matcha: a kiosk of its own, with a green fascia and a garden around the bar.")}
               </p>
               <span style={{ fontFamily: "var(--font-jost), sans-serif", fontWeight: "500", fontSize: "11px", letterSpacing: "0.18em", textTransform: "uppercase", color: "#5c5c5a" }}>
-                {t("Victoria Gate, Leeds · Opening soon")}
+                {t("Victoria Gate, Leeds · Open")}
               </span>
             </div>
           </div>

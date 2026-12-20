@@ -187,5 +187,5 @@ export const ABOUT: Table = {
     "Le matcha, en pleine vue. Une ligne consacrée au matcha : un kiosque à part, avec une enseigne verte et un jardin autour du comptoir.",
     "抹茶を、開かれた場所へ。抹茶のためのライン。緑のファサードを持つ独立したキオスクで、バーのまわりには庭があります。",
   ],
-  "Victoria Gate, Leeds · Opening soon": ["Victoria Gate, Leeds · 即將開業", "Victoria Gate, Leeds · Próxima apertura", "Victoria Gate, Leeds · Ouverture prochaine", "Victoria Gate, Leeds · 近日オープン"],
+  "Victoria Gate, Leeds · Open": ["Victoria Gate, Leeds · 營業中", "Victoria Gate, Leeds · Abierto", "Victoria Gate, Leeds · Ouvert", "Victoria Gate, Leeds · 営業中"],
 };
